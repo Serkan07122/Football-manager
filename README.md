@@ -1,0 +1,1 @@
+Pro Football Manager 6 lig iPhone PWA. 2026/27 snapshot; transfer pencereleri açık olduğundan kadro verileri güncellenebilir. Bu prototip seçili güncel oyuncu verileri içerir; tam lisanslı kapsamlı veri tabanı değildir.
